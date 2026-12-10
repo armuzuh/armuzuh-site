@@ -1,18 +1,5 @@
-<style>
-.logo img{
-    height:60px;
-    width:auto;
-}
-</style>
-.brand{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    color:#2d8cff;
-    font-size:32px;
-    font-weight:bold;
-}
-
-.brand img{
-    height:60px;
-}
+<header style="text-align:center;padding:30px;">
+    <img src="ArmuzuhLogo.png"
+         alt="Armuzuh"
+         style="max-width:300px;width:100%;height:auto;">
+</header>
