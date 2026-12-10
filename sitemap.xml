@@ -7,16 +7,6 @@
   </url>
 
   <url>
-    <loc>https://armuzuh.info/about.html</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://armuzuh.info/services.html</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://armuzuh.info/contact.html</loc>
     <priority>0.8</priority>
   </url>
