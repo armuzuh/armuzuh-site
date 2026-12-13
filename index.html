@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-<header></header>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Armuzuh | Innovation. Integrity. Excellence.</title>
 
 <link rel="icon" type="image/png" href="Designer.png">
@@ -17,18 +18,18 @@
 
 body{
     font-family:Arial, sans-serif;
-    background:#f4f6f9;
+    background:linear-gradient(180deg,#eef4ff 0%,#dbe7fa 100%);
     color:#333;
     line-height:1.6;
 }
 
 header{
-    background:#fff;
+    background:white;
     padding:10px 30px;
 }
 
 .logo{
-    height:70px;
+    height:60px;
 }
 
 nav{
@@ -50,7 +51,7 @@ nav a:hover{
 
 .hero{
     background:
-    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.60)),
     url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a');
     background-size:cover;
     background-position:center;
@@ -60,8 +61,8 @@ nav a:hover{
     flex-direction:column;
     justify-content:center;
     align-items:center;
-    text-align:center;
 
+    text-align:center;
     color:white;
     padding:40px 20px;
 }
@@ -73,14 +74,14 @@ nav a:hover{
 }
 
 .hero h1{
-    font-size:3rem;
     color:#f5a623;
+    font-size:3rem;
     margin-bottom:20px;
 }
 
 .hero p{
-    font-size:1.2rem;
     max-width:700px;
+    font-size:1.2rem;
     margin-bottom:30px;
 }
 
@@ -106,17 +107,18 @@ nav a:hover{
 }
 
 .section-title{
-    font-size:2rem;
-    margin-bottom:30px;
     color:#001844;
+    font-size:2rem;
+    margin-bottom:25px;
 }
 
 .card{
-    background:white;
+    background:#f8fbff;
+    border:1px solid #d6e3f5;
+    border-radius:12px;
     padding:25px;
     margin-bottom:20px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
 }
 
 .card h3{
@@ -131,12 +133,17 @@ nav a:hover{
 
 .contact-info p{
     margin:15px 0;
-    font-size:1.1rem;
 }
 
-.values{
-    display:grid;
-    gap:20px;
+.contact-info a{
+    color:#007BFF;
+    text-decoration:none;
+}
+
+.about-section{
+    background:rgba(255,255,255,.5);
+    padding:40px;
+    border-radius:15px;
 }
 
 footer{
@@ -168,7 +175,7 @@ footer a:hover{
 }
 
 nav a{
-    margin:0 10px;
+    margin:0 8px;
 }
 
 }
@@ -233,72 +240,72 @@ nav a{
     </div>
 
     <div class="contact-info">
-
-        <p>Email:
-            <a href="mailto:contact@armuzuh.info">contact@armuzuh.info</a>
+        <p>
+            Email:
+            <a href="mailto:fo@armuzuh.info">fo@armuzuh.info</a>
         </p>
 
-        <p>Phone:
+        <p>
+            Phone:
             <a href="tel:3802439967">(380) 243-9967</a>
         </p>
-
     </div>
 
     <h2 class="section-title">Our Core Values</h2>
 
-    <div class="values">
+    <div class="card">
+        <h3>Innovation</h3>
+        <p>Forward-thinking strategies and modern solutions.</p>
+    </div>
 
-        <div class="card">
-            <h3>Innovation</h3>
-            <p>Forward-thinking strategies and modern solutions.</p>
-        </div>
+    <div class="card">
+        <h3>Integrity</h3>
+        <p>Built on trust, transparency, and accountability.</p>
+    </div>
 
-        <div class="card">
-            <h3>Integrity</h3>
-            <p>Built on trust, transparency, and accountability.</p>
-        </div>
-
-        <div class="card">
-            <h3>Excellence</h3>
-            <p>Committed to delivering quality in everything we do.</p>
-        </div>
-
+    <div class="card">
+        <h3>Excellence</h3>
+        <p>Committed to delivering quality in everything we do.</p>
     </div>
 
     <br><br>
 
-    <h2 class="section-title">About Armuzuh</h2>
+    <div class="about-section">
 
-    <p>
-        Armuzuh was founded on the principles of innovation, integrity,
-        and excellence. We believe lasting success is achieved through
-        strong partnerships, creative thinking, and a commitment to
-        delivering value.
-    </p>
+        <h2 class="section-title">About Armuzuh</h2>
 
-    <br>
+        <p>
+            Armuzuh was founded on the principles of innovation, integrity,
+            and excellence. We believe lasting success is achieved through
+            strong partnerships, creative thinking, and a commitment to
+            delivering value.
+        </p>
 
-    <h3>Our Mission</h3>
+        <br>
 
-    <p>
-        To provide innovative solutions and trusted partnerships that
-        empower individuals and organizations to reach their full
-        potential.
-    </p>
+        <h3>Our Mission</h3>
 
-    <br>
+        <p>
+            To provide innovative solutions and trusted partnerships that
+            empower individuals and organizations to reach their full
+            potential.
+        </p>
 
-    <h3>Our Vision</h3>
+        <br>
 
-    <p>
-        To become a recognized leader in delivering modern, reliable,
-        and impactful solutions.
-    </p>
+        <h3>Our Vision</h3>
 
-    <br><br>
+        <p>
+            To become a recognized leader in delivering modern,
+            reliable, and impactful solutions.
+        </p>
 
-    <div style="text-align:center;">
-        <a href="contact.html" class="btn">Contact Us Today</a>
+        <br><br>
+
+        <div style="text-align:center;">
+            <a href="contact.html" class="btn">Contact Us Today</a>
+        </div>
+
     </div>
 
 </div>
