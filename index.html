@@ -34,6 +34,10 @@ nav a {
     font-weight: bold;
 }
 
+nav a:hover {
+    color: #1E90FF;
+}
+
 .hero {
     background:
         linear-gradient(
@@ -48,41 +52,27 @@ nav a {
 
     color: white;
     text-align: center;
-
-    padding: 50px 20px;
+    padding: 35px 20px;
 }
 
-}
 .logo {
     display: block;
     margin: 0 auto 15px auto;
-    max-width: 320px;
+    max-width: 260px;
     width: 100%;
     height: auto;
 }
 
-.hero h1 {
-    font-size: 60px;
-    color: #1E90FF;
-    margin-bottom: 10px;
-}
-
 .hero h2 {
     color: #FF8C00;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
+    font-size: 2rem;
 }
 
 .hero p {
     font-size: 18px;
     max-width: 700px;
     margin: 0 auto 20px auto;
-    line-height: 1.6;
-}
-
-.hero p {
-    font-size: 18px;
-    max-width: 700px;
-    margin: 0 auto;
     line-height: 1.6;
 }
 
@@ -93,7 +83,7 @@ nav a {
     padding: 12px 24px;
     text-decoration: none;
     border-radius: 6px;
-    margin-top: 25px;
+    margin-top: 15px;
 }
 
 .btn:hover {
@@ -108,11 +98,7 @@ nav a {
 }
 
 .section {
-    margin-bottom: 50px;
-}
-
-.section h2 {
-    margin-bottom: 20px;
+    margin-bottom: 60px;
 }
 
 .cards {
@@ -133,11 +119,40 @@ nav a {
     margin-bottom: 10px;
 }
 
+.contact-info {
+    margin: 40px 0;
+    font-size: 18px;
+}
+
+.contact-info a {
+    color: #1E90FF;
+    text-decoration: none;
+}
+
+.contact-button {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.contact-button a {
+    background: #1E90FF;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
 footer {
     background: #0f172a;
     color: white;
     text-align: center;
     padding: 25px;
+}
+
+footer a {
+    color: #1E90FF;
+    text-decoration: none;
 }
 </style>
 </head>
@@ -147,163 +162,141 @@ footer {
 <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
-   
-</div>
     <a href="contact.html">Contact</a>
-
     <a href="services.html">Services</a>
 </nav>
 
 <section class="hero">
-
- <img src="Designer.png"
-     alt="ARMUZUH Logo"
-     class="logo">
-
+    <img src="Designer.png" alt="ARMUZUH Logo" class="logo">
 
     <h2>Innovation. Integrity. Excellence.</h2>
 
     <p>
-        Transforming ideas into opportunities through trusted partnerships
-        and innovative solutions.
+        Transforming ideas into opportunities through trusted partnerships and innovative solutions.
     </p>
 
     <a href="contact.html" class="btn">Contact Us</a>
-      
-
 </section>
 
 <div class="container">
 
     <section class="section">
         <h2>Welcome to Armuzuh</h2>
+        <br>
 
-         <h1>Our Services</h1>
-
-<div class="card">
-    <h3>Business Consulting</h3>
-    <p>
-        Strategic guidance and solutions to help organizations
-        improve performance and growth.
-    </p>
-</div>
-
-<div class="card">
-    <h3>Technology Solutions</h3>
-    <p>
-        Innovative technology services designed to improve
-        efficiency and productivity.
-    </p>
-</div>
-
-<div class="card">
-    <h3>Project Management</h3>
-    <p>
-        Planning, coordination, and execution of projects
-        from concept to completion.
-    </p>
-</div>
-
-<div class="card">
-    <h3>Partnership Development</h3>
-    <p>
-        Building strong business relationships and
-        long-term strategic partnerships.
-    </p>
-        <p>
-            Armuzuh focuses on innovation, integrity, and excellence.
-            We help individuals and organizations achieve success through
-            professional services, modern solutions, and long-term partnerships.
-        </p>
-    </section>
-
-   <section class="section">
-Email: FO@ARMUZUH.INFO
-       <br>
-Phone: (380) 243-9967
-
-<br>
-
-</section>
+        <h1>Our Services</h1>
+        <br>
 
         <div class="cards">
 
             <div class="card">
-                <h3>Innovation</h3>
-                <p>
-                    Forward-thinking strategies and modern solutions.
-                </p>
+                <h3>Business Consulting</h3>
+                <p>Strategic guidance and solutions to help organizations improve performance and growth.</p>
             </div>
 
             <div class="card">
-                <h3>Integrity</h3>
-                <p>
-                    Built on trust, transparency, and accountability.
-                </p>
+                <h3>Technology Solutions</h3>
+                <p>Innovative technology services designed to improve efficiency and productivity.</p>
             </div>
 
             <div class="card">
-                <h3>Excellence</h3>
+                <h3>Project Management</h3>
+                <p>Planning, coordination, and execution of projects from concept to completion.</p>
+            </div>
+
+            <div class="card">
+                <h3>Partnership Development</h3>
                 <p>
-                    Committed to delivering quality in everything we do.
+                    Building strong business relationships and long-term strategic partnerships.
                 </p>
             </div>
 
         </div>
     </section>
 
-    
-<h1>About Armuzuh</h1>
+    <div class="contact-info">
+        Email:
+        <a href="mailto:fo@armuzuh.info">fo@armuzuh.info</a>
+        <br><br>
 
-  
-<p>
-Armuzuh was founded on the principles of innovation,
-integrity, and excellence.
-</p>
+        Phone:
+        <a href="tel:+13802439967">(380) 243-9967</a>
+    </div>
 
-<p>
-We believe that lasting success is achieved through
-strong partnerships, creative thinking, and a commitment
-to delivering value.
-</p>
+    <section class="section">
 
-<h2>Our Mission</h2>
+        <div class="cards">
 
-<p>
-To provide innovative solutions and trusted partnerships
-that empower individuals and organizations to reach
-their full potential.
-</p>
+            <div class="card">
+                <h3>Innovation</h3>
+                <p>Forward-thinking strategies and modern solutions.</p>
+            </div>
 
-<h2>Our Vision</h2>
+            <div class="card">
+                <h3>Integrity</h3>
+                <p>Built on trust, transparency, and accountability.</p>
+            </div>
 
-<p>
-To become a recognized leader in delivering modern,
-reliable, and impactful solutions.
-</p>
-<div style="text-align:center;margin-top:30px;">
-    <a href="contact.html" style="
-        background:#1e88ff;
-        color:white;
-        text-decoration:none;
-        padding:15px 30px;
-        border-radius:8px;
-        font-weight:bold;
-        display:inline-block;">
-        Contact Us Today
-    </a>
+            <div class="card">
+                <h3>Excellence</h3>
+                <p>Committed to delivering quality in everything we do.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h1>About Armuzuh</h1>
+        <br>
+
+        <p>
+            Armuzuh was founded on the principles of innovation, integrity, and excellence.
+        </p>
+
+        <br>
+
+        <p>
+            We believe that lasting success is achieved through strong partnerships,
+            creative thinking, and a commitment to delivering value.
+        </p>
+
+        <br>
+
+        <h2>Our Mission</h2>
+        <p>
+            To provide innovative solutions and trusted partnerships that empower individuals and organizations to reach their full potential.
+        </p>
+
+        <br>
+
+        <h2>Our Vision</h2>
+        <p>
+            To become a recognized leader in delivering modern, reliable, and impactful solutions.
+        </p>
+
+        <div class="contact-button">
+            <a href="contact.html">Contact Us Today</a>
+        </div>
+
+    </section>
+
 </div>
 
 <footer>
 
-<p>
-<a href="https://www.linkedin.com" target="_blank">LinkedIn</a> |
-<a href="https://www.facebook.com" target="_blank">Facebook</a> |
-<a href="https://www.instagram.com" target="_blank">Instagram</a>
-</p>
+    <p>
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> |
+        <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+        <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    </p>
 
-<br>
-    
-© 2026 Armuzuh. All Rights Reserved.
+    <br>
+
+    <p>© 2026 Armuzuh. All Rights Reserved.</p>
 
 </footer>
+
+</body>
+</html>
