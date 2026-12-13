@@ -1,143 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Armuzuh | Innovation. Integrity. Excellence.</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Armuzuh | Innovation. Integrity. Excellence.</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f7fa;
-            color: #333;
-        }
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
 
-        header {
-            background: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
+nav{
+    background:#07132d;
+    padding:15px;
+    text-align:center;
+}
 
-        nav {
-            margin-top: 10px;
-        }
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-        }
+.hero{
+    background:#2e3b63;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
 
-        .container {
-            max-width: 800px;
-            margin: 50px auto;
-            padding: 20px;
-        }
+.hero h1{
+    color:#ff9800;
+    margin-bottom:15px;
+}
 
-        h1 {
-            text-align: center;
-            color: #003366;
-        }
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.6;
+}
 
-        .contact-form {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            margin-top: 30px;
-        }
+.contact-section{
+    max-width:800px;
+    margin:50px auto;
+    padding:20px;
+}
 
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            font-size: 16px;
-            box-sizing: border-box;
-        }
+.contact-card{
+    background:white;
+    border-radius:10px;
+    padding:30px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
 
-        .contact-form button {
-            background: #003366;
-            color: white;
-            border: none;
-            padding: 14px;
-            border-radius: 6px;
-            font-size: 16px;
-            cursor: pointer;
-        }
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
 
-        .contact-form button:hover {
-            background: #0055aa;
-        }
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    box-sizing:border-box;
+    font-size:16px;
+}
 
-        footer {
-            text-align: center;
-            background: #003366;
-            color: white;
-            padding: 15px;
-            margin-top: 50px;
-        }
-    </style>
+.contact-form button{
+    background:#1e88ff;
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.contact-form button:hover{
+    background:#1565c0;
+}
+
+.contact-info{
+    margin-top:30px;
+    line-height:1.8;
+}
+
+footer{
+    background:#07132d;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+footer a{
+    color:#4da3ff;
+    text-decoration:none;
+    margin:0 10px;
+}
+</style>
 </head>
 
 <body>
 
-<header>
-    <h2>Armuzuh</h2>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="services.html">Services</a>
+</nav>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-</header>
-
-<div class="container">
-
-    <h1>Contact Us</h1>
-
-    <p style="text-align:center;">
-        We'd love to hear from you. Send us a message and we'll get back to you as soon as possible.
+<section class="hero">
+    <h1>Contact Armuzuh</h1>
+    <p>
+        We welcome inquiries about business consulting, technology solutions,
+        project management, and partnership opportunities.
     </p>
+</section>
 
-    <form action="https://formspree.io/f/moewjdel" method="POST" class="contact-form">
+<section class="contact-section">
 
-        <input
-            type="text"
-            name="name"
-            placeholder="Your Name"
-            required>
+    <div class="contact-card">
 
-        <input
-            type="email"
-            name="email"
-            placeholder="Your Email"
-            required>
+        <form action="https://formspree.io/f/moewjdel" method="POST" class="contact-form">
 
-        <textarea
-            name="message"
-            rows="6"
-            placeholder="Your Message"
-            required></textarea>
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required>
 
-        <input
-            type="hidden"
-            name="_next"
-            value="https://armuzuh.info/thank-you.html">
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required>
 
-        <button type="submit">
-            Send Message
-        </button>
+            <textarea
+                name="message"
+                rows="6"
+                placeholder="Your Message"
+                required></textarea>
 
-    </form>
+            <input
+                type="hidden"
+                name="_next"
+                value="https://armuzuh.info/thank-you.html">
 
-</div>
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <div class="contact-info">
+            <strong>Email:</strong> fo@armuzuh.info<br>
+            <strong>Phone:</strong> (380) 243-9967
+        </div>
+
+    </div>
+
+</section>
 
 <footer>
-    <p>&copy; 2026 Armuzuh. All Rights Reserved.</p>
+    <p>
+        <a href="#">LinkedIn</a> |
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a>
+    </p>
+    <p>© 2026 Armuzuh. All Rights Reserved.</p>
 </footer>
 
 </body>
