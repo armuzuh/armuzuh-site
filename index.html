@@ -8,74 +8,185 @@
 
 <meta name="description" content="Armuzuh provides innovative solutions, trusted partnerships, and professional services.">
 
+<link rel="icon" type="image/png" href="favicon.png">
+
 <style>
-.hero {
-    background:
-        linear-gradient(
-            rgba(7,18,48,0.85),
-            rgba(7,18,48,0.85)
-        ),
-        url('hero.jpg');
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    color: white;
-    text-align: center;
-    padding: 25px 20px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.logo {
-    display: block;
-    margin: 0 auto 15px auto;
-    max-width: 300px;
-    width: 100%;
-    height: auto;
-}
-
-.hero h2 {
-    color: #FF8C00;
-    margin-bottom: 15px;
-    font-size: 2rem;
-}
-
-.hero p {
-    font-size: 18px;
-    max-width: 700px;
-    margin: 0 auto 20px auto;
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
     line-height: 1.6;
 }
 
-.contact-info {
-    margin: 40px 0;
-    font-size: 18px;
+nav {
+    background: #07132d;
+    padding: 18px;
     text-align: center;
 }
 
-.section h1 {
-    margin-bottom: 20px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 16px;
 }
 
-.section h2 {
+nav a:hover {
+    color: #1e90ff;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(7,19,45,0.9),
+        rgba(7,19,45,0.85)
+    );
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+.hero h2 {
+    color: #ff9800;
+    font-size: 3rem;
     margin-bottom: 15px;
 }
 
+.hero p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1e88ff;
+    color: white;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0066cc;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section {
+    margin-bottom: 70px;
+}
+
+.section h1 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #1e88ff;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    text-align: center;
+    font-size: 20px;
+    margin: 50px 0;
+}
+
+.contact-info a {
+    color: #1e88ff;
+    text-decoration: none;
+}
+
+.contact-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.contact-button a {
+    display: inline-block;
+    background: #1e88ff;
+    color: white;
+    text-decoration: none;
+    padding: 15px 32px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.contact-button a:hover {
+    background: #0066cc;
+}
+
 footer {
-    background: #0f172a;
+    background: #07132d;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px 20px;
 }
 
 footer a {
     color: white;
     text-decoration: none;
-    margin: 0 5px;
+    margin: 0 8px;
 }
 
 footer a:hover {
-    color: #1E90FF;
+    color: #1e90ff;
+}
+
+@media (max-width: 768px) {
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
 }
 </style>
 </head>
@@ -90,7 +201,8 @@ footer a:hover {
 </nav>
 
 <section class="hero">
-    <img src="Designer.png" alt="ARMUZUH Logo" class="logo">
+
+    <img src="Designer.png" alt="Armuzuh Logo" class="logo">
 
     <h2>Innovation. Integrity. Excellence.</h2>
 
@@ -99,16 +211,16 @@ footer a:hover {
     </p>
 
     <a href="contact.html" class="btn">Contact Us</a>
+
 </section>
 
 <div class="container">
 
     <section class="section">
+
         <h2>Welcome to Armuzuh</h2>
-        <br>
 
         <h1>Our Services</h1>
-        <br>
 
         <div class="cards">
 
@@ -129,21 +241,23 @@ footer a:hover {
 
             <div class="card">
                 <h3>Partnership Development</h3>
-                <p>
-                    Building strong business relationships and long-term strategic partnerships.
-                </p>
+                <p>Building strong business relationships and long-term strategic partnerships.</p>
             </div>
 
         </div>
+
     </section>
 
     <div class="contact-info">
+
         Email:
         <a href="mailto:fo@armuzuh.info">fo@armuzuh.info</a>
+
         <br><br>
 
         Phone:
         <a href="tel:+13802439967">(380) 243-9967</a>
+
     </div>
 
     <section class="section">
@@ -172,7 +286,6 @@ footer a:hover {
     <section class="section">
 
         <h1>About Armuzuh</h1>
-        <br>
 
         <p>
             Armuzuh was founded on the principles of innovation, integrity, and excellence.
@@ -188,6 +301,7 @@ footer a:hover {
         <br>
 
         <h2>Our Mission</h2>
+
         <p>
             To provide innovative solutions and trusted partnerships that empower individuals and organizations to reach their full potential.
         </p>
@@ -195,6 +309,7 @@ footer a:hover {
         <br>
 
         <h2>Our Vision</h2>
+
         <p>
             To become a recognized leader in delivering modern, reliable, and impactful solutions.
         </p>
@@ -220,3 +335,6 @@ footer a:hover {
     <p>© 2026 Armuzuh. All Rights Reserved.</p>
 
 </footer>
+
+</body>
+</html>
