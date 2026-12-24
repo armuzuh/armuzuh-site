@@ -2,19 +2,19 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Armuzuh | Innovation. Integrity. Excellence.</title>
 
-<meta name="description"
-content="Armuzuh provides business consulting, technology solutions, project management, and partnership development services.">
+<meta name="description" content="Armuzuh provides business consulting, technology solutions, project management, and partnership development services.">
 
 <link rel="icon" type="image/png" href="Designer.png">
 
 <style>
 
-/* GENERAL SETTINGS */
+/* GENERAL */
 
 * {
     margin: 0;
@@ -33,30 +33,50 @@ body {
     line-height: 1.7;
 }
 
-/* HEADER */
+/* COMPACT HEADER */
 
 header {
     background: linear-gradient(110deg, #ffffff, #edf5ff);
     border-bottom: 2px solid #b9824b;
-    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
 }
 
 .header-container {
     max-width: 1320px;
     margin: auto;
-    padding: 15px 30px;
+    padding: 4px 30px;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 20px;
+
+    min-height: 100px;
+}
+
+/* LOGO */
+
+.logo-link {
+    display: block;
+    width: 185px;
+    height: 95px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
 }
 
 .logo {
-    width: 300px;
-    max-width: 100%;
-    height: auto;
     display: block;
+    position: absolute;
+
+    width: 185px;
+    height: 185px;
+
+    max-width: none;
+    object-fit: contain;
+
+    top: -45px;
+    left: 0;
 }
 
 /* NAVIGATION */
@@ -66,16 +86,17 @@ nav {
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
 }
 
 nav a {
     color: #183351;
     text-decoration: none;
-    padding: 11px 18px;
+    padding: 10px 16px;
     font-weight: bold;
-    border-radius: 8px;
-    transition: 0.3s;
+    font-size: 0.95rem;
+    border-radius: 7px;
+    transition: background 0.3s, color 0.3s;
 }
 
 nav a:hover,
@@ -88,8 +109,6 @@ nav a.active {
 
 .hero {
     position: relative;
-    isolation: isolate;
-
     min-height: 620px;
 
     background:
@@ -133,7 +152,6 @@ nav a.active {
     line-height: 1.15;
     max-width: 800px;
     margin-bottom: 25px;
-
     text-shadow: 0 5px 25px rgba(0,0,0,0.5);
 }
 
@@ -167,7 +185,7 @@ nav a.active {
 
     box-shadow: 0 8px 25px rgba(0,0,0,0.35);
 
-    transition: 0.3s;
+    transition: transform 0.3s, background 0.3s;
 }
 
 .btn:hover {
@@ -204,7 +222,7 @@ nav a.active {
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
     margin-bottom: 65px;
 }
@@ -218,18 +236,16 @@ nav a.active {
 
     border: 1px solid rgba(70,121,154,0.5);
     border-radius: 14px;
-
     padding: 30px;
 
     box-shadow: 0 12px 35px rgba(0,0,0,0.25);
 
-    transition: 0.3s;
+    transition: transform 0.3s, border-color 0.3s;
 }
 
 .card:hover {
     transform: translateY(-5px);
     border-color: #b9824b;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
 }
 
 .card h3 {
@@ -246,7 +262,7 @@ nav a.active {
 
 .values-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
     margin-bottom: 65px;
 }
@@ -283,7 +299,7 @@ nav a.active {
     margin-top: 35px;
 }
 
-/* CONTACT INFORMATION */
+/* CONTACT */
 
 .contact-info {
     text-align: center;
@@ -335,15 +351,23 @@ footer p {
 
     .header-container {
         flex-direction: column;
-        padding: 15px;
+        gap: 0;
+        padding: 5px 15px 12px;
+    }
+
+    .logo-link {
+        width: 165px;
+        height: 85px;
     }
 
     .logo {
-        width: 230px;
+        width: 165px;
+        height: 165px;
+        top: -40px;
     }
 
     nav {
-        gap: 5px;
+        gap: 4px;
     }
 
     nav a {
@@ -405,7 +429,7 @@ footer p {
 
     <div class="header-container">
 
-        <a href="index.html">
+        <a href="index.html" class="logo-link" aria-label="Armuzuh Home">
 
             <img
                 src="armuzuh-3d-logo.png.png"
@@ -431,8 +455,7 @@ footer p {
 
 </header>
 
-
-<!-- FUTURISTIC HERO SECTION -->
+<!-- HERO -->
 
 <section class="hero">
 
@@ -460,223 +483,203 @@ footer p {
 
 </section>
 
-
 <!-- MAIN CONTENT -->
 
 <main class="container">
 
+    <!-- WELCOME -->
 
-<!-- WELCOME -->
+    <section class="welcome">
 
-<section class="welcome">
+        <h2 class="section-title">
+            Welcome to Armuzuh
+        </h2>
 
-    <h2 class="section-title">
-        Welcome to Armuzuh
-    </h2>
+        <p>
+            Practical solutions that create value,
+            solve real challenges, and drive progress.
+        </p>
 
-    <p>
-        Practical solutions that create value,
-        solve real challenges, and drive progress.
-    </p>
+    </section>
 
-</section>
+    <!-- SERVICES -->
 
+    <section>
 
-<!-- SERVICES -->
+        <h2 class="section-title">
+            Our Services
+        </h2>
 
-<section>
+        <div class="card-grid">
 
-    <h2 class="section-title">
-        Our Services
-    </h2>
+            <div class="card">
 
-    <div class="card-grid">
+                <h3>Business Consulting</h3>
 
-        <div class="card">
+                <p>
+                    Strategic guidance and solutions to help
+                    organizations improve performance and growth.
+                </p>
 
-            <h3>Business Consulting</h3>
+            </div>
 
-            <p>
-                Strategic guidance and solutions to help
-                organizations improve performance and growth.
-            </p>
+            <div class="card">
 
-        </div>
+                <h3>Technology Solutions</h3>
 
+                <p>
+                    Innovative technology services designed
+                    to improve efficiency and productivity.
+                </p>
 
-        <div class="card">
+            </div>
 
-            <h3>Technology Solutions</h3>
+            <div class="card">
 
-            <p>
-                Innovative technology services designed
-                to improve efficiency and productivity.
-            </p>
+                <h3>Project Management</h3>
 
-        </div>
+                <p>
+                    Planning, coordination, and execution
+                    of projects from concept to completion.
+                </p>
 
+            </div>
 
-        <div class="card">
+            <div class="card">
 
-            <h3>Project Management</h3>
+                <h3>Partnership Development</h3>
 
-            <p>
-                Planning, coordination, and execution
-                of projects from concept to completion.
-            </p>
+                <p>
+                    Building strong business relationships
+                    and long-term strategic partnerships.
+                </p>
 
-        </div>
-
-
-        <div class="card">
-
-            <h3>Partnership Development</h3>
-
-            <p>
-                Building strong business relationships
-                and long-term strategic partnerships.
-            </p>
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- CORE VALUES -->
 
+    <section>
 
-<!-- CORE VALUES -->
+        <h2 class="section-title">
+            Our Core Values
+        </h2>
 
-<section>
+        <div class="values-grid">
 
-    <h2 class="section-title">
-        Our Core Values
-    </h2>
+            <div class="card">
 
-    <div class="values-grid">
+                <h3>Innovation</h3>
 
-        <div class="card">
+                <p>
+                    Forward-thinking strategies and modern solutions.
+                </p>
 
-            <h3>Innovation</h3>
+            </div>
 
-            <p>
-                Forward-thinking strategies and modern solutions.
-            </p>
+            <div class="card">
 
-        </div>
+                <h3>Integrity</h3>
 
+                <p>
+                    Built on trust, transparency, and accountability.
+                </p>
 
-        <div class="card">
+            </div>
 
-            <h3>Integrity</h3>
+            <div class="card">
 
-            <p>
-                Built on trust, transparency, and accountability.
-            </p>
+                <h3>Excellence</h3>
 
-        </div>
+                <p>
+                    Committed to delivering quality in everything we do.
+                </p>
 
-
-        <div class="card">
-
-            <h3>Excellence</h3>
-
-            <p>
-                Committed to delivering quality in everything we do.
-            </p>
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- ABOUT ARMUZUH -->
 
+    <section class="about-section">
 
-<!-- ABOUT ARMUZUH -->
+        <h2 class="section-title">
+            About Armuzuh
+        </h2>
 
-<section class="about-section">
+        <p>
+            Armuzuh was founded on the principles of innovation,
+            integrity, and excellence.
 
-    <h2 class="section-title">
-        About Armuzuh
-    </h2>
+            We believe lasting success is achieved through
+            strong partnerships, creative thinking, and
+            a commitment to delivering value.
+        </p>
 
-    <p>
-        Armuzuh was founded on the principles of innovation,
-        integrity, and excellence.
+        <h3>Our Mission</h3>
 
-        We believe lasting success is achieved through
-        strong partnerships, creative thinking, and
-        a commitment to delivering value.
-    </p>
+        <p>
+            To provide innovative solutions and trusted
+            partnerships that empower individuals and
+            organizations to reach their full potential.
+        </p>
 
+        <h3>Our Vision</h3>
 
-    <h3>Our Mission</h3>
+        <p>
+            To become a recognized leader in delivering
+            modern, reliable, and impactful solutions.
+        </p>
 
-    <p>
-        To provide innovative solutions and trusted
-        partnerships that empower individuals and
-        organizations to reach their full potential.
-    </p>
+        <div class="about-button">
 
+            <a href="contact.html" class="btn">
+                Contact Us Today
+            </a>
 
-    <h3>Our Vision</h3>
+        </div>
 
-    <p>
-        To become a recognized leader in delivering
-        modern, reliable, and impactful solutions.
-    </p>
+    </section>
 
+    <!-- CONTACT -->
 
-    <div class="about-button">
+    <section class="contact-info">
 
-        <a href="contact.html" class="btn">
-            Contact Us Today
-        </a>
+        <h2 class="section-title">
+            Get in Touch
+        </h2>
 
-    </div>
+        <p>
+            Email:
+            <a href="mailto:contact@armuzuh.info">
+                contact@armuzuh.info
+            </a>
+        </p>
 
-</section>
+        <p>
+            Phone:
+            <a href="tel:3802439967">
+                (380) 243-9967
+            </a>
+        </p>
 
-
-<!-- CONTACT INFORMATION -->
-
-<section class="contact-info">
-
-    <h2 class="section-title">
-        Get in Touch
-    </h2>
-
-    <p>
-        Email:
-        <a href="mailto:contact@armuzuh.info">
-            contact@armuzuh.info
-        </a>
-    </p>
-
-    <p>
-        Phone:
-        <a href="tel:3802439967">
-            (380) 243-9967
-        </a>
-    </p>
-
-</section>
-
+    </section>
 
 </main>
-
 
 <!-- FOOTER -->
 
 <footer>
 
     <p>
-
         <a href="#">LinkedIn</a> |
-
         <a href="#">Facebook</a> |
-
         <a href="#">Instagram</a>
-
     </p>
 
     <p>
