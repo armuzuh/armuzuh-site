@@ -52,36 +52,33 @@ header {
     justify-content: space-between;
 
     gap: 20px;
-    min-height: 135px;
+    min-height: 125px;
 }
 
-/* LARGER LOGO WITH IMPROVED ALIGNMENT */
+/* LOGO - FULL IMAGE WITHOUT CROPPING */
 
 .logo-link {
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 210px;
-    height: 110px;
+    width: 200px;
+    height: 115px;
 
-    overflow: hidden;
-    position: relative;
+    overflow: visible;
     flex-shrink: 0;
 }
 
 .logo {
     display: block;
-    position: relative;
 
-    width: 205px;
-    height: 205px;
+    width: 200px;
+    height: 110px;
 
-    max-width: none;
+    max-width: 100%;
     object-fit: contain;
 
-    top: 0;
-    left: 0;
+    position: static;
 }
 
 /* NAVIGATION */
@@ -363,15 +360,16 @@ footer p {
     }
 
     .logo-link {
-    width: 150px;
-    height: 115px;
+    width: 175px;
+    height: 100px;
+    overflow: visible;
 }
 
 .logo {
-    width: 145px;
-    height: 145px;
-    top: 0;
-    left: 0;
+    width: 175px;
+    height: 100px;
+    position: static;
+    object-fit: contain;
 }
 
     nav {
@@ -694,10 +692,7 @@ footer p {
         &copy; 2026 Armuzuh. All Rights Reserved.
     </p>
 
-    <p style="font-size:11px;color:#a7b8cb;">
-        Visual in this file was generated with Microsoft Copilot.
-    </p>
-
+   
 </footer>
 
 </body>
