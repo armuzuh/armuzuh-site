@@ -1,326 +1,691 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Armuzuh | Innovation. Integrity. Excellence.</title>
 
+<meta name="description"
+content="Armuzuh provides business consulting, technology solutions, project management, and partnership development services.">
+
 <link rel="icon" type="image/png" href="Designer.png">
 
 <style>
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    font-family:Arial, sans-serif;
-    background:linear-gradient(180deg,#eef4ff 0%,#dbe7fa 100%);
-    color:#333;
-    line-height:1.6;
+html {
+    scroll-behavior: smooth;
 }
 
-header{
-    background:white;
-    padding:10px 30px;
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #071426;
+    color: #dbe8f7;
+    line-height: 1.7;
 }
 
-.logo{
-    height:60px;
+/* HEADER */
+
+header {
+    background: linear-gradient(110deg, #ffffff, #edf5ff);
+    border-bottom: 2px solid #b9824b;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
 }
 
-nav{
-    background:#001844;
-    padding:15px;
-    text-align:center;
+.header-container {
+    max-width: 1320px;
+    margin: auto;
+    padding: 15px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 20px;
-    font-weight:bold;
+.logo {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
-nav a:hover{
-    color:#f5a623;
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.hero{
+nav a {
+    color: #183351;
+    text-decoration: none;
+    padding: 11px 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #083c70;
+    color: white;
+}
+
+/* FUTURISTIC HERO */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 620px;
+
     background:
-    linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.60)),
-    url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a');
-    background-size:cover;
-    background-position:center;
-    min-height:600px;
+        linear-gradient(
+            90deg,
+            rgba(3,15,35,0.96) 0%,
+            rgba(4,24,53,0.86) 38%,
+            rgba(4,24,53,0.18) 100%
+        ),
+        url("armuzuh-futuristic-globe.png");
 
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
-    text-align:center;
-    color:white;
-    padding:40px 20px;
+    display: flex;
+    align-items: center;
+
+    border-bottom: 3px solid #b9824b;
 }
 
-.hero img{
-    width:300px;
-    max-width:90%;
-    margin-bottom:25px;
+.hero-content {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    padding: 90px 35px;
 }
 
-.hero h1{
-    color:#f5a623;
-    font-size:3rem;
-    margin-bottom:20px;
+.hero-label {
+    color: #e6b57f;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
 }
 
-.hero p{
-    max-width:700px;
-    font-size:1.2rem;
-    margin-bottom:30px;
+.hero h1 {
+    color: white;
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    line-height: 1.15;
+    max-width: 800px;
+    margin-bottom: 25px;
+
+    text-shadow: 0 5px 25px rgba(0,0,0,0.5);
 }
 
-.btn{
-    display:inline-block;
-    background:#007BFF;
-    color:white;
-    text-decoration:none;
-    padding:15px 35px;
-    border-radius:8px;
-    font-weight:bold;
+.hero p {
+    color: #e5edf9;
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin-bottom: 35px;
 }
 
-.btn:hover{
-    background:#0056b3;
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        #d8a46b,
+        #a9652c
+    );
+
+    color: white;
+    text-decoration: none;
+
+    padding: 15px 32px;
+    border: 1px solid #f2c18d;
+    border-radius: 7px;
+
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+
+    transition: 0.3s;
 }
 
-.container{
-    width:90%;
-    max-width:1100px;
-    margin:auto;
-    padding:60px 0;
+.btn:hover {
+    background: #b9824b;
+    transform: translateY(-3px);
 }
 
-.section-title{
-    color:#001844;
-    font-size:2rem;
-    margin-bottom:25px;
+/* MAIN CONTENT */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 0;
 }
 
-.card{
-    background:#f8fbff;
-    border:1px solid #d6e3f5;
-    border-radius:12px;
-    padding:25px;
-    margin-bottom:20px;
-    box-shadow:0 4px 12px rgba(0,0,0,.08);
+.section-title {
+    color: #f4f8ff;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
 }
 
-.card h3{
-    color:#007BFF;
-    margin-bottom:10px;
+.welcome {
+    margin-bottom: 60px;
 }
 
-.contact-info{
-    text-align:center;
-    margin:50px 0;
+.welcome p {
+    color: #b6cbe4;
+    font-size: 1.2rem;
+    max-width: 800px;
 }
 
-.contact-info p{
-    margin:15px 0;
+/* SERVICE CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 65px;
 }
 
-.contact-info a{
-    color:#007BFF;
-    text-decoration:none;
+.card {
+    background: linear-gradient(
+        145deg,
+        #122e4d,
+        #0b1b32
+    );
+
+    border: 1px solid rgba(70,121,154,0.5);
+    border-radius: 14px;
+
+    padding: 30px;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+
+    transition: 0.3s;
 }
 
-.about-section{
-    background:rgba(255,255,255,.5);
-    padding:40px;
-    border-radius:15px;
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #b9824b;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
 }
 
-footer{
-    background:#001844;
-    color:white;
-    text-align:center;
-    padding:40px 20px;
-    margin-top:50px;
+.card h3 {
+    color: #8dd5ff;
+    font-size: 1.35rem;
+    margin-bottom: 12px;
 }
 
-footer a{
-    color:white;
-    text-decoration:none;
-    margin:0 10px;
+.card p {
+    color: #dbe8f7;
 }
 
-footer a:hover{
-    color:#f5a623;
+/* CORE VALUES */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 65px;
 }
 
-@media(max-width:768px){
+/* ABOUT SECTION */
 
-.hero h1{
-    font-size:2rem;
+.about-section {
+    background: linear-gradient(
+        135deg,
+        #102c4a,
+        #0b1c34
+    );
+
+    border: 1px solid rgba(189,139,80,0.5);
+    border-radius: 18px;
+
+    padding: 45px;
+
+    box-shadow: 0 14px 40px rgba(0,0,0,0.3);
 }
 
-.hero img{
-    width:220px;
+.about-section h3 {
+    color: #e7b57e;
+    margin-top: 25px;
+    margin-bottom: 10px;
 }
 
-nav a{
-    margin:0 8px;
+.about-section p {
+    margin-bottom: 15px;
 }
 
+.about-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact-info p {
+    margin: 15px 0;
+}
+
+.contact-info a {
+    color: #9bdcff;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    background: #030c1a;
+    border-top: 1px solid #b9824b;
+
+    color: white;
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    color: #e7b57e;
+}
+
+footer p {
+    margin: 15px 0;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 230px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        min-height: 520px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 70px 25px;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    .card-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        padding: 25px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .btn,
+    .card {
+        transition: none;
+    }
 }
 
 </style>
+
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <img src="Designer.png" alt="Armuzuh Logo" class="logo">
+
+    <div class="header-container">
+
+        <a href="index.html">
+
+            <img
+                src="armuzuh-3d-logo.png.png"
+                alt="Armuzuh 3D Logo"
+                class="logo"
+            >
+
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html" class="active">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="services.html">Services</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </div>
+
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="services.html">Services</a>
-</nav>
+
+<!-- FUTURISTIC HERO SECTION -->
 
 <section class="hero">
 
-    <img src="Designer.png" alt="Armuzuh Logo">
+    <div class="hero-content">
 
-    <h1>Innovation. Integrity. Excellence.</h1>
+        <div class="hero-label">
+            A New Standard of Possibility
+        </div>
 
-    <p>
-        Transforming ideas into opportunities through trusted partnerships
-        and innovative solutions.
-    </p>
+        <h1>
+            Innovation. Integrity.<br>
+            Excellence.
+        </h1>
 
-    <a href="contact.html" class="btn">Contact Us</a>
+        <p>
+            Transforming ideas into opportunities through
+            trusted partnerships and innovative solutions.
+        </p>
+
+        <a href="services.html" class="btn">
+            Explore Our Services &rarr;
+        </a>
+
+    </div>
 
 </section>
 
-<div class="container">
 
-    <h2>Welcome to Armuzuh</h2>
+<!-- MAIN CONTENT -->
 
-    <br>
+<main class="container">
 
-    <h2 class="section-title">Our Services</h2>
 
-    <div class="card">
-        <h3>Business Consulting</h3>
-        <p>Strategic guidance and solutions to help organizations improve performance and growth.</p>
-    </div>
+<!-- WELCOME -->
 
-    <div class="card">
-        <h3>Technology Solutions</h3>
-        <p>Innovative technology services designed to improve efficiency and productivity.</p>
-    </div>
+<section class="welcome">
 
-    <div class="card">
-        <h3>Project Management</h3>
-        <p>Planning, coordination, and execution of projects from concept to completion.</p>
-    </div>
+    <h2 class="section-title">
+        Welcome to Armuzuh
+    </h2>
 
-    <div class="card">
-        <h3>Partnership Development</h3>
-        <p>Building strong business relationships and long-term strategic partnerships.</p>
-    </div>
+    <p>
+        Practical solutions that create value,
+        solve real challenges, and drive progress.
+    </p>
 
-    <div class="contact-info">
-        <p>
-            Email:
-            <a href="mailto:contact@armuzuh.info">contact@armuzuh.info</a>
-        </p>
+</section>
 
-        <p>
-            Phone:
-            <a href="tel:3802439967">(380) 243-9967</a>
-        </p>
-    </div>
 
-    <h2 class="section-title">Our Core Values</h2>
+<!-- SERVICES -->
 
-    <div class="card">
-        <h3>Innovation</h3>
-        <p>Forward-thinking strategies and modern solutions.</p>
-    </div>
+<section>
 
-    <div class="card">
-        <h3>Integrity</h3>
-        <p>Built on trust, transparency, and accountability.</p>
-    </div>
+    <h2 class="section-title">
+        Our Services
+    </h2>
 
-    <div class="card">
-        <h3>Excellence</h3>
-        <p>Committed to delivering quality in everything we do.</p>
-    </div>
+    <div class="card-grid">
 
-    <br><br>
+        <div class="card">
 
-    <div class="about-section">
+            <h3>Business Consulting</h3>
 
-        <h2 class="section-title">About Armuzuh</h2>
+            <p>
+                Strategic guidance and solutions to help
+                organizations improve performance and growth.
+            </p>
 
-        <p>
-            Armuzuh was founded on the principles of innovation, integrity,
-            and excellence. We believe lasting success is achieved through
-            strong partnerships, creative thinking, and a commitment to
-            delivering value.
-        </p>
+        </div>
 
-        <br>
 
-        <h3>Our Mission</h3>
+        <div class="card">
 
-        <p>
-            To provide innovative solutions and trusted partnerships that
-            empower individuals and organizations to reach their full
-            potential.
-        </p>
+            <h3>Technology Solutions</h3>
 
-        <br>
+            <p>
+                Innovative technology services designed
+                to improve efficiency and productivity.
+            </p>
 
-        <h3>Our Vision</h3>
+        </div>
 
-        <p>
-            To become a recognized leader in delivering modern,
-            reliable, and impactful solutions.
-        </p>
 
-        <br><br>
+        <div class="card">
 
-        <div style="text-align:center;">
-            <a href="contact.html" class="btn">Contact Us Today</a>
+            <h3>Project Management</h3>
+
+            <p>
+                Planning, coordination, and execution
+                of projects from concept to completion.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Partnership Development</h3>
+
+            <p>
+                Building strong business relationships
+                and long-term strategic partnerships.
+            </p>
+
         </div>
 
     </div>
 
-</div>
+</section>
+
+
+<!-- CORE VALUES -->
+
+<section>
+
+    <h2 class="section-title">
+        Our Core Values
+    </h2>
+
+    <div class="values-grid">
+
+        <div class="card">
+
+            <h3>Innovation</h3>
+
+            <p>
+                Forward-thinking strategies and modern solutions.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Integrity</h3>
+
+            <p>
+                Built on trust, transparency, and accountability.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Excellence</h3>
+
+            <p>
+                Committed to delivering quality in everything we do.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT ARMUZUH -->
+
+<section class="about-section">
+
+    <h2 class="section-title">
+        About Armuzuh
+    </h2>
+
+    <p>
+        Armuzuh was founded on the principles of innovation,
+        integrity, and excellence.
+
+        We believe lasting success is achieved through
+        strong partnerships, creative thinking, and
+        a commitment to delivering value.
+    </p>
+
+
+    <h3>Our Mission</h3>
+
+    <p>
+        To provide innovative solutions and trusted
+        partnerships that empower individuals and
+        organizations to reach their full potential.
+    </p>
+
+
+    <h3>Our Vision</h3>
+
+    <p>
+        To become a recognized leader in delivering
+        modern, reliable, and impactful solutions.
+    </p>
+
+
+    <div class="about-button">
+
+        <a href="contact.html" class="btn">
+            Contact Us Today
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT INFORMATION -->
+
+<section class="contact-info">
+
+    <h2 class="section-title">
+        Get in Touch
+    </h2>
+
+    <p>
+        Email:
+        <a href="mailto:contact@armuzuh.info">
+            contact@armuzuh.info
+        </a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:3802439967">
+            (380) 243-9967
+        </a>
+    </p>
+
+</section>
+
+
+</main>
+
+
+<!-- FOOTER -->
 
 <footer>
 
     <p>
+
         <a href="#">LinkedIn</a> |
+
         <a href="#">Facebook</a> |
+
         <a href="#">Instagram</a>
+
     </p>
 
-    <br>
+    <p>
+        &copy; 2026 Armuzuh. All Rights Reserved.
+    </p>
 
-    <p>&copy; 2026 Armuzuh. All Rights Reserved.</p>
+    <p style="font-size:11px;color:#a7b8cb;">
+        Visual in this file was generated with Microsoft Copilot.
+    </p>
 
 </footer>
 
