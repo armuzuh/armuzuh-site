@@ -44,22 +44,27 @@ header {
 .header-container {
     max-width: 1320px;
     margin: auto;
-    padding: 4px 30px;
+
+    padding: 5px 30px;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
 
-    min-height: 100px;
+    gap: 20px;
+    min-height: 135px;
 }
 
-/* LOGO */
+/* LOGO - IMPROVED CROP AND ALIGNMENT */
 
 .logo-link {
-    display: block;
-    width: 185px;
-    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 160px;
+    height: 125px;
+
     overflow: hidden;
     position: relative;
     flex-shrink: 0;
@@ -67,15 +72,15 @@ header {
 
 .logo {
     display: block;
-    position: absolute;
+    position: relative;
 
-    width: 185px;
-    height: 185px;
+    width: 155px;
+    height: 155px;
 
     max-width: none;
     object-fit: contain;
 
-    top: -45px;
+    top: 0;
     left: 0;
 }
 
@@ -356,15 +361,16 @@ footer p {
     }
 
     .logo-link {
-        width: 165px;
-        height: 85px;
-    }
+    width: 150px;
+    height: 115px;
+}
 
-    .logo {
-        width: 165px;
-        height: 165px;
-        top: -40px;
-    }
+.logo {
+    width: 145px;
+    height: 145px;
+    top: 0;
+    left: 0;
+}
 
     nav {
         gap: 4px;
